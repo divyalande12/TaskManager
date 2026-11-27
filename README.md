@@ -1,57 +1,107 @@
+
 # Task Manager Application
 
+A web-based Task Manager application developed using Java, Spring Boot, Thymeleaf, and PostgreSQL.
+
 ## Project Description
-A web-based Task Manager application developed using Java Spring Boot and PostgreSQL.
+
+The Task Manager application helps users create, manage, update, delete, search, and filter tasks through a user-friendly web interface and REST APIs.
 
 ## Technologies Used
+
 - Java 17
 - Spring Boot
 - Spring Data JPA
-- PostgreSQL
+- Spring MVC
 - Thymeleaf
-- HTML, CSS, Bootstrap
+- PostgreSQL
 - Maven
+- HTML5, CSS3, Bootstrap
 - Postman
 
 ## Features
-- Create Task
-- View All Tasks
-- Update Task
-- Delete Task
-- Search Task by Title
-- Filter Tasks by Status
-- Filter Tasks by Priority
-- Input Validation
 
-## Task Details
+- Create new tasks
+- View all tasks
+- Update existing tasks
+- Delete tasks
+- Search tasks by title
+- Filter tasks by status
+- Filter tasks by priority
+- Task validation
+- RESTful API integration
+- PostgreSQL database integration
+
+## Task Fields
+
 - Title
 - Description
 - Status
 - Priority
 - Due Date
 
-## API Endpoints
+## REST API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
-| POST | /api/tasks | Create Task |
-| GET | /api/tasks | Get All Tasks |
-| GET | /api/tasks/{id} | Get Task by ID |
-| PUT | /api/tasks/{id} | Update Task |
-| DELETE | /api/tasks/{id} | Delete Task |
-| GET | /api/tasks/search | Search Tasks |
+| POST | `/api/tasks` | Create a task |
+| GET | `/api/tasks` | Get all tasks |
+| GET | `/api/tasks/{id}` | Get task by ID |
+| GET | `/api/tasks/search` | Search and filter tasks |
+| PUT | `/api/tasks/{id}` | Update a task |
+| DELETE | `/api/tasks/{id}` | Delete a task |
 
-## Database
-PostgreSQL
+## Database Configuration
 
-Database Name: task_manager_db
+The application uses PostgreSQL.
 
-## How to Run
-1. Open the project in Spring Tool Suite.
-2. Configure PostgreSQL in application.properties.
-3. Create database task_manager_db.
-4. Run TaskManagerApplication.java.
-5. Open http://localhost:8089 in your browser.
+Create a database named:
 
-## Developer
+`task_manager_db`
+
+Configure the database password using the `DB_PASSWORD` environment variable.
+
+## How to Run the Project
+
+1. Clone the repository:
+
+   `git clone https://github.com/divyalande12/TaskManager.git`
+
+2. Open the project in Spring Tool Suite or Eclipse.
+
+3. Configure PostgreSQL and the `DB_PASSWORD` environment variable.
+
+4. Update Maven dependencies.
+
+5. Run `TaskManagerApplication.java`.
+
+6. Open the application:
+
+   `http://localhost:8089`
+
+## Project Structure
+
+```text
+TaskManager
+ ├── src/main/java
+ │    └── com.divya.reservation
+ │         ├── controller
+ │         ├── entity
+ │         ├── exception
+ │         ├── repository
+ │         └── service
+ │
+ ├── src/main/resources
+ │    ├── templates
+ │    └── application.properties
+ │
+ ├── src/test
+ ├── pom.xml
+ └── README.md
+```
+
+## Author
+
 Divya Lande
+
+GitHub: https://github.com/divyalande12
